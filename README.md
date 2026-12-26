@@ -69,17 +69,7 @@ Check the pinout of your specific sensor modules before wiring. Some DHT11 modul
 - Add IoT-based remote monitoring and mobile notifications.
 - Explore solar-powered operation.
 
-## Team Members
 
-- Keerthi R
-- Dhruthi Sridhar
-- Mehnaaz Jaffar
-- Harshitha S R
-- Monisha D
-
-## Acknowledgement
-
-We thank our mentors and the Department of Electronics and Communication Engineering at Dayananda Sagar Academy of Technology & Management (DSATM) for their guidance and support.
 
 ---
 
